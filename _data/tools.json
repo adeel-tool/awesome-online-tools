@@ -1118,5 +1118,13 @@
     "name": "RankAutomate Free Local SEO Audit Tool",
     "pricing": "Free",
     "url": "https://rankautomateagency.com/free-local-seo-audit-tool/"
+  },
+  {
+    "name": "Content Decay Refresh Prioritizer",
+    "url": "https://trytoolz.com/content-decay-refresh-prioritizer/",
+    "category": "SEO Tools",
+    "description": "Rank declining pages by lost clicks and traffic value so you refresh the content that matters first.",
+    "pricing": "Free",
+    "featured": false
   }
 ]
