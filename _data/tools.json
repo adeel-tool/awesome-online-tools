@@ -288,6 +288,14 @@
     "url": "https://www.calcforcars.com"
   },
   {
+    "name": "Debt Payoff Planner",
+    "url": "https://trytoolz.com/debt-payoff-planner/",
+    "category": "Finance Tools",
+    "description": "Compare snowball, avalanche and hybrid debt payoff plans to see debt-free date and total interest paid.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
