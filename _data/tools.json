@@ -1118,5 +1118,13 @@
     "name": "RankAutomate Free Local SEO Audit Tool",
     "pricing": "Free",
     "url": "https://rankautomateagency.com/free-local-seo-audit-tool/"
+  },
+  {
+    "name": "Keyword Cannibalization Detector",
+    "url": "https://trytoolz.com/keyword-cannibalization-detector/",
+    "category": "SEO Tools",
+    "description": "Detect pages competing for the same keyword in Search Console data and see which page should win.",
+    "pricing": "Free",
+    "featured": false
   }
 ]
