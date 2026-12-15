@@ -288,6 +288,14 @@
     "url": "https://www.calcforcars.com"
   },
   {
+    "name": "Scope Creep Calculator",
+    "url": "https://trytoolz.com/scope-creep-calculator/",
+    "category": "Finance Tools",
+    "description": "Calculate the unpaid cost of extra client work and generate a polite change-order email for freelancers.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
