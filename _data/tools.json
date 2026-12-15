@@ -736,6 +736,14 @@
     "url": "https://jlptread.com/words/furigana"
   },
   {
+    "name": "Resume Keyword Matcher",
+    "url": "https://trytoolz.com/resume-keyword-matcher/",
+    "category": "Education Tools",
+    "description": "Compare your resume with a job description to see match score and missing must-have keywords instantly.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
