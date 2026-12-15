@@ -288,6 +288,14 @@
     "url": "https://www.calcforcars.com"
   },
   {
+    "name": "Marketplace Take-Home Calculator",
+    "url": "https://trytoolz.com/marketplace-take-home-calculator/",
+    "category": "Finance Tools",
+    "description": "Work out what to charge on Fiverr, Upwork, Etsy or Gumroad to take home your target amount.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
