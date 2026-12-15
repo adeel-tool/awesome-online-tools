@@ -736,6 +736,14 @@
     "url": "https://jlptread.com/words/furigana"
   },
   {
+    "name": "Marking Workload Planner",
+    "url": "https://trytoolz.com/marking-workload-planner/",
+    "category": "Education Tools",
+    "description": "Plan marking workload across days before a deadline, based on scripts, minutes per script and available time.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
