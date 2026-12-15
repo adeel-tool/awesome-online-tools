@@ -288,6 +288,14 @@
     "url": "https://www.calcforcars.com"
   },
   {
+    "name": "Overdue Invoice Calculator",
+    "url": "https://trytoolz.com/overdue-invoice-calculator/",
+    "category": "Finance Tools",
+    "description": "Calculate late fees on overdue invoices and generate staged payment reminder emails for freelancers and small businesses.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
