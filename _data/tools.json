@@ -1118,5 +1118,13 @@
     "name": "RankAutomate Free Local SEO Audit Tool",
     "pricing": "Free",
     "url": "https://rankautomateagency.com/free-local-seo-audit-tool/"
+  },
+  {
+    "name": "Internal Link Opportunity Finder",
+    "url": "https://trytoolz.com/internal-link-opportunity-finder/",
+    "category": "SEO Tools",
+    "description": "Find orphan pages and ranked internal link suggestions from your sitemap and Search Console data, entirely in your browser.",
+    "pricing": "Free",
+    "featured": false
   }
 ]
